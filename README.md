@@ -2,7 +2,7 @@
 
 > Blazing Flavours. Zero Mercy. Maximum Heat.
 
-A fully animated, production-grade restaurant website built with React + Vite.
+A fully AI Vibe coded animated, production-grade restaurant website built with React + Vite.
 
 ## Tech Stack
 - **React 18** + **Vite** — lightning-fast dev & build
